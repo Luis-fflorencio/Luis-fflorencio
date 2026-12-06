@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Full-Stack`**
 
-Me chamo Luis Felipe Florêncio, tenho 17 anos e sou natural de São Paulo. Atualmente, estou cursando o 2º ano do ensino médio e, ao mesmo tempo, mergulhado no mundo da programação, estudando tanto Desenvolvimento Front-End quanto Back-End com o tecnico da Universidade Unicesumar e estudos por fora. Desde que tive meu primeiro contato com a área da tecnologia, descobri uma verdadeira paixão por desenvolvimento web, especialmente no Front-End, onde já adquiri uma boa base de conhecimentos e habilidades práticas.
+Me chamo Luis Felipe Florêncio, tenho 17 anos e sou natural de São Paulo. Atualmente, estou cursando o 2º ano do ensino médio e, ao mesmo tempo, mergulhado no mundo da programação, estudando tanto Desenvolvimento Front-End quanto Back-End com o tecnico da Universidade Unicesumar e estudos por fora. Desde que tive meu primeiro contato com a área da tecnologia, descobri uma verdadeira paixão por desenvolvimento web, onde já adquiri uma boa base de conhecimentos e habilidades práticas.
 Gosto de explorar diferentes ferramentas, linguagens e frameworks, e estou sempre procurando entender como posso tornar meus projetos mais eficientes, acessíveis e visualmente agradáveis. A cada novo desafio, vejo uma oportunidade de evoluir, de aprender com meus erros e de me superar.
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=068700&width=435&lines=Desenvolvedor+Full-Stack;Veja+meus+projetos;Vamos+conversar%3F" alt="Typing SVG" /></a>
